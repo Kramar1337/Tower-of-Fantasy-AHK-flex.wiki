@@ -118,6 +118,13 @@ __V - Macro Key__
 
 </details>
 
+
+<details>
+<summary>Конфигурационный файл</summary>
+В папке есть файл "data\tofuConfig.ini", можно настроить все кнопки и отключить не нужный функционал
+</details>
+
+
 <details>
 <summary>Безопасность</summary>
 
