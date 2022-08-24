@@ -99,8 +99,8 @@ __V - Macro Key__
  - Numpad 1 - AutoAttack(70ms) - Просто спамит клик мыши (быстрее нельзя, кикнет с сервера в момент зависания сервера)
  - Numpad 2 - InventoryClicker(15ms) - Спамит клик мыши быстрее.
  - Numpad 3 - AutoFlyHack Экипировать и забиндить глайдер, первый клик "Macro Key" - вкл, повторный клик "Macro Key" - выкл
- - Numpad 4 - Huma combo t1
- - Numpad 5 - Huma combo t2
+ - Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
+ - Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
  - Numpad 6 - FRIGG Shift+LButton (Test)
  - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Кататься на доске для серфа по земле)
  - Numpad 8 - Samir Dash ходьба рывками [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
