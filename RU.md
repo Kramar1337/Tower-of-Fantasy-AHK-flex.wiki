@@ -1,7 +1,9 @@
 Кликни на пункт чтобы получить подробное описание ниже.
 
 <details>
-__<summary>Установка и запуск</summary>__
+<summary>
+__Установка и запуск__
+</summary>
 
 1. Скачать и установить [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
 
