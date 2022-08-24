@@ -18,8 +18,10 @@
 <details>
 <summary>Служебные клавиши</summary>
 Можно перебиндить в "data\tofuConfig.ini"
+
  - End - Завершить работу AHK
  - PgUp - Приостановить - возобновить работу AHK
+
 </details>
 
 <details>
