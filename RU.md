@@ -118,6 +118,7 @@ __V - Macro Key__
  - Numpad 1 - AutoAttack(70ms) - Просто спамит клик мыши (быстрее нельзя, кикнет с сервера в момент зависания сервера)
  - Numpad 2 - InventoryClicker(15ms) - Спамит клик мыши быстрее.
  - Numpad 3 - AutoFlyHack (Экипировать и забиндить глайдер), первый клик "Macro Key" - вкл, повторный клик "Macro Key" - выкл
+
 Можно на одной полоске стамины пролететь всю карту вдоль и поперек: забраться повыше, прыгнуть и нажать "Macro Key"
 
  - Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
