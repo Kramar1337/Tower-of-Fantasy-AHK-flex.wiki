@@ -111,6 +111,7 @@ __V - Macro Key__
 
 </details>
 
-
-
+<details>
+<summary>Безопасность</summary>
+</details>
 
