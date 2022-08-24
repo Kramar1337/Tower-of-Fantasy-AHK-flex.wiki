@@ -1,5 +1,5 @@
 <details>
-<summary>__Установка и запуск__</summary>
+<summary>Установка и запуск</summary>
 1. Скачать и установить [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
 
   "Custom installation" => "Unicode 64" => All checkboxes => "Install"
@@ -13,7 +13,7 @@
 </details>
 
 <details>
-<summary>__Функционал__</summary>
+<summary>Функционал</summary>
 __F1 - Карта__
 
 
