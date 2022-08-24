@@ -14,6 +14,7 @@
 
 <details>
 <summary>Функционал</summary>
+
 __F1 - Карта__
 
 
