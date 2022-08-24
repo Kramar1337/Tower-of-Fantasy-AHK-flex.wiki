@@ -90,6 +90,25 @@ __4 - Абузный полет__
 Как биндить? В игре ставим гаджет глайдер в удобный нам слот, открываем "data\debug\VirtualCodeKeys.ahk" нажимаем на кнопку которая использует глайдер и получаем виртуальный код, жмем "Copy" и вставляем в "data\tofuConfig.ini" параметр "key_flyhackGajetKey= виртуальный номер клавиши"
 
 В игре просто удерживаем кнопку "4" и мы висим в воздухе (медленно падаем)
+
+__V - Macro Key__
+
+По нажатию "Macro Key" запускается ниже выбранный макрос:
+
+ - Numpad 0 - Off (разблокировать кнопку Macro Key)
+ - Numpad 1 - AutoAttack(70ms) - Просто спамит клик мыши (быстрее нельзя, кикнет с сервера в момент зависания сервера)
+ - Numpad 2 - InventoryClicker(15ms) - Спамит клик мыши быстрее.
+ - Numpad 3 - AutoFlyHack Экипировать и забиндить глайдер, первый клик "Macro Key" - вкл, повторный клик "Macro Key" - выкл
+ - Numpad 4 - Huma combo t1
+ - Numpad 5 - Huma combo t2
+ - Numpad 6 - FRIGG Shift+LButton (Test)
+ - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Кататься на доске для серфа по земле)
+ - Numpad 8 - Samir Dash ходьба рывками [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
+ - Numpad 9 - Nemesis Air hold (Находясь в воздухе удерживать "Macro Key")
+ - NumpadAdd - Diluc Vertical Flight (Экипировать и забиндить глайдер) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
+ - Alt + Numpad 1 - SHIRO Chakram
+ - Alt + Numpad 2 - Karasuma drill (Test) (Экипировать и забиндить глайдер)
+
 </details>
 
 
