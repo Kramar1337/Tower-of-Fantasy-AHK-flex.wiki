@@ -1,6 +1,15 @@
 Кликни на пункт чтобы получить подробное описание ниже.
 
 <details>
+<summary>Служебные клавиши</summary>
+Можно перебиндить в "data\tofuConfig.ini"
+
+ - Esc - Остановить некоторые потоки
+ - End - Завершить работу AHK
+ - PgUp - Приостановить - возобновить работу AHK
+</details>
+
+<details>
 <summary>Установка и запуск</summary>
 
 1. Скачать и установить [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
