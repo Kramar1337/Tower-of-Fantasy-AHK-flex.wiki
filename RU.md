@@ -25,6 +25,16 @@
 </details>
 
 <details>
+<summary>Трей меню</summary>
+
+ - Reload - Перезагружает скрипт
+ - Pause-Play - Приостановить - возобновить работу AHK
+ - Сreate AHK shortcut - Создать ярлык на рабочем столе
+ - ForceUpdate - Перекачать скрипт и импортировать настройки (по сути - обновление)
+ - Exit - Завершить работу AHK
+</details>
+
+<details>
 <summary>Функционал</summary>
 
 __F1 - *Карта__
