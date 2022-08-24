@@ -1,5 +1,6 @@
 <details>
 <summary>Установка и запуск</summary>
+
 1. Скачать и установить [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
 
   "Custom installation" => "Unicode 64" => All checkboxes => "Install"
