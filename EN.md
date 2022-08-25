@@ -88,7 +88,6 @@ First click - the script clicks to the center of the screen every 5 seconds
 Press again - the script will stop
 
 __Z - Skip dialogs__
-
 There are 2 modes available in "data\tofuConfig.ini":
 
  - ModeSkipNPS=0 manually hold "Z" and wait for the end of the dialogues
@@ -126,4 +125,40 @@ You can fly the entire map up and down on one strip of stamina: climb higher, ju
  - Numpad 6 - FRIGG Shift+LButton (Test)
  - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride the surfboard on the ground)
  - Numpad 8 - Samir Dash jerky walking [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
- - Numpad 9 - Nemesis Air hold
+ - Numpad 9 - Nemesis Air hold (While in the air, hold "Macro Key")
+ - NumpadAdd - Diluc Vertical Flight (Equip and Bind Glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
+ - Alt + Numpad 1 - SHIRO Chakram
+ - Alt + Numpad 2 - Karasuma drill (Test) (Equip and Bind Glider)
+
+</details>
+
+
+<details>
+<summary>Configuration file</summary>
+The folder contains the file "data\tofuConfig.ini", you can configure all the buttons and disable unnecessary functionality
+</details>
+
+
+<details>
+<summary>Security</summary>
+
+It is difficult to briefly explain how AutoHotkey and anti-cheats work, everything will be detailed later.
+
+Crutches don't help much. There are 3 items in the configuration file "data\tofuConfig.ini"
+
+ - ScWinrenamer=1 Window Renamer
+ - ScRenamer=0 Script Renamer
+ - ScHachCh=0 Hash changer
+</details>
+
+<details>
+<summary>Problems</summary>
+The script does not run \ Runs but nothing works at all?
+
+ - Main reason, I use "AutoHotkeyU64.exe" 64 bit Unicode version with Cyrillic support. You have a different version. You need to uninstall AutoHotkey and install following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
+ - Something is preventing the script from working properly. Add to antivirus exclusion.
+
+Some function does not work correctly, does not work at all.
+
+ - Probably a test function, you need to report a problem by opening a ticket on Github and describing in detail what and how.
+</details>
