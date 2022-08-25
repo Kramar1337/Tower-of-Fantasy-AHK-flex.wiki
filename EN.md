@@ -1,3 +1,5 @@
+*Automatic translation
+
 Click on an item for a detailed description below.
 
 <details>
