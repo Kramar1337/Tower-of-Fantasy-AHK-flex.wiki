@@ -1,16 +1,16 @@
 *Automatic translation
 
-Click on an item for a detailed description below.
+Click on the item to get a detailed description below.
 
 <details>
 <summary>Installation and launch</summary>
 
-1. Download and install [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
+1. Download and install [Autohotkey.com ](https://www.autohotkey.com/download/ahk-install.exe )
 
-  "Custom installation" => "Unicode 64" => All checkboxes => "Install"
+"Custom installation" => "Unicode 64" => All checkboxes => "Install"
 ![hippo](https://media.giphy.com/media/LerrohpjasApOHH9G1/giphy.gif)
 
-2. Download repository (Code > [Download Zip👌](https://github.com/Kramar1337/Tower-of-Fantasy-AHK-flex/archive/main.zip))
+2. Download the repository (Code > [Download Zip 👌 ](https://github.com/Kramar1337/Tower-of-Fantasy-AHK-flex/archive/main.zip ))
 
 3. Configure "TOFu\data\tofuConfig.ini" as needed
 
@@ -18,149 +18,153 @@ Click on an item for a detailed description below.
 </details>
 
 <details>
-<summary>Utility keys</summary>
-Can be rebind to "data\tofuConfig.ini"
+<summary>Service keys</summary>
+You can re-bind to "data\tofuConfig.ini"
 
- - End - End AHK
- - PgUp - Suspend - resume AHK
+- End - Shut down AHK
+- PgUp - Suspend - Resume AHK
 
 </details>
 
 <details>
 <summary>Tray menu</summary>
 
- - Reload - Reloads the script
- - Pause-Play - Pause - resume AHK
- - Сreate AHK shortcut - Create a shortcut on the desktop
- - ForceUpdate - Download the script and import the settings (essentially - update)
- - Exit - Quit AHK
+- Reload - Reloads the script
+- Pause-Play - Pause - Resume AHK
+- Create AHK shortcut - Create desktop shortcut
+- forceUpdate - Download the script and import the settings (in fact - update)
+- Exit - Shut down AHK
 </details>
 
 <details>
-<summary>Function</summary>
+<summary>Functionality</summary>
 
 __F1 - *Map__
 
-First press - opens the map, minimizes the game
+The first click opens the map, the game is minimized
 
-Press again - the game is minimized, the map is opened
+Pressing again - the game is minimized, the map opens
 
-By pressing a hot key, the script expands the window with the map and minimizes the window with the game; if there is no map, the script will launch the map from the default browser
+By pressing the hotkey, the script expands the window with the map and minimizes the window with the game if there is no map, the script will launch the map from the default browser
 
-The configuration file has additional parameters "data\tofuConfig.ini"
+The configuration file has additional parameters "data\tofuConfig.ini", map selection, browser selection, mouse centering.
 
 __F2 - *Overlay__
 
-First click - unfold pseudo overlay
+The first click - the pseudo overlay unfolds
 
-Press again - the overlay collapses
- - Left Right buttons switch pages
- - The ESC button always collapses the overlay
+Pressing again - the overlay collapses
 
-__F3 - *Auto Walk__
+- Left Right - switch pages
+- ESC - collapses the overlay
 
-Sticky button "W", the character flies-swims-runs himself
+__F3 - *Auto walking__
 
-If the parameter "UseControlSendVar=1" is set, then the character runs even if the window is minimized (minimize the game window, press "F3" - the character runs)
+Sticking of the "W" button, the character flies-swims-runs by himself
+
+If there is a parameter "UseControlSendVar=1", then the character runs even if the window is minimized (minimize the game window, press "F3" - the character ran)
 
 __F - Fast Loot__
 
-Pressing the "F" button: the script spams the "F" button
+We clamp the "F" button: the script spams the "F" button
 
 __F4 - *Slot for specific macros__
 
-There will be rare, useless, specific macros.
+There will be rare, useless, specific macros lying here. Some macros can work with a minimized window. I went into the game, pressed "F4", cut the FPS (for example, RTSS, 10FPS norms) and went to play another game. VLC player conflicts for some reason. I do not recommend going to games with a good anti-cheat.
 
-Open "data\tofuConfig.ini" set default macro "OldMacroBackVar=1"
+Open "data\tofuConfig.ini" configure the default macro by default "OldMacroBackVar=1"
 
- - 0 - Disable switching macros with "Up" "Down" arrows
- - 1 - AFK farming, spam "F" every 5 sec
- - 2 - AFK surfer achievement, "W" and "A" buttons stuck
- - 3 - AFK farming on Hilda, spam "Click" every 5 sec
- - 4 - AFK farming, spam "F" sticky "W" and "A" buttons. Grenade Farm(-75, -845)
+- 0 - Disable
+- 1 - AFK farming, spam "F" every 5 sec
+- 2 - AFK surfer's achievement, sticking of the "W" and "A" buttons
+- 3 - AFK farming on Hilda, spam "Click" every 5 sec
+- 4 - AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
 
-Specific macros can be switched with the arrows on the keyboard "Up" "Down"
+Specific macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboard)
 
-__F9 - Automatically accept lobby__
+__F9 - Automatically accept the lobby__
 
-When the online sags, the selection of players in the dungeon will take a long time, the script clicks on the item "Accept"
+When the online subsides, the selection of players in the dungeon will take a long time, the script clicks on the "Accept" item
 
-First click - the script clicks to the center of the screen every 5 seconds
+The first click - the script clicks in the center of the screen every 5 seconds
 
-Press again - the script will stop
+Pressing again - the script will stop
 
 __Z - Skip dialogs__
+
 There are 2 modes available in "data\tofuConfig.ini":
 
- - ModeSkipNPS=0 manually hold "Z" and wait for the end of the dialogues
- - ModeSkipNPS=1 first press starts auto skip, second press cancels it
+- ModeSkipNPS=0 manually hold "Z" and wait for the end of the dialogs
+- ModeSkipNPS=1 the first press starts the auto-skip, the second press cancels it
 
-Mode "1" makes it difficult to write to the chat, but skips dialogs very effectively (rerollers will be happy)
+Mode "0" response delay 180ms, less likely to conflict with chat
+
+The "1" mode prevents you from writing to the chat, but it skips dialogs more effectively (rerollers will be happy)
 
 PgUp - Suspend - resume AHK, will help solve the problem with the chat
 
 __X - Endless Climbing__
 
-The name speaks for itself. The main feature of the script, the basis of the basics!, perfectly measured the timings, after using the script it will not be possible to play without the script, very addictive. On sloping surfaces it will not be as effective.
+The name speaks for itself. The main feature of the script, the basis of the basics!, perfectly measured the timings, after using the script, it will not be possible to play without a script, very addictive. It will not be as effective on inclined surfaces.
 
-__4 - Abuse flight__
+__4 - Abuzny flight__
 
-Legal fly hack? They will allow you to hover in the air and slowly fall. There is something better, more on that later. Open "data\tofuConfig.ini" bindim "key_flyhackGajetKey=vk52"
+A legal fly hack? They will allow you to hang in the air and slowly fall. There is something better, more on that later. Open "data\tofuConfig.ini" bindim "key_flyhackGajetKey=vk52"
 
-How to bind? In the game, we put the glider gadget in a slot convenient for us, open "data\debug\VirtualCodeKeys.ahk", click on the button that uses the glider and get a virtual code, click "Copy" and paste the "key_flyhackGajetKey= virtual" parameter into "data\tofuConfig.ini" key number"
+How to bind? In the game, we put the glider gadget in a slot convenient for us, open "data\debug\ VirtualCodeKeys.ahk", click on the button that uses the glider and get a virtual code, click "Copy" and paste the parameter "key_flyhackGajetKey= virtual key number" into "data\tofuConfig.ini"
 
-In the game, just hold down the "4" button and we are hanging in the air (slowly falling)
+In the game, just hold down the "4" button and we hang in the air (slowly falling)
 
 __V - Macro Key__
 
-By pressing "Macro Key" the selected macro is launched below:
+By pressing the "Macro Key", the selected macro is launched below:
 
- - Numpad 0 - Off (Unlock Macro Key Button)
- - Numpad 1 - AutoAttack(70ms) - Just spam mouse click
- - Numpad 2 - InventoryClicker(15ms) - Spam mouse click faster.
- - Numpad 3 - AutoFlyHack (Equip and bind glider), first click "Macro Key" - on, second click "Macro Key" - off
+- Numpad 0 - Off (unlock the Macro Key button)
+- Numpad 1 - AutoAttack(70ms) - Just spamming a mouse click (it can't be faster, it kicks from the server when the server freezes)
+- Numpad 2 - InventoryClicker(15ms) - Spamming a mouse click faster.
+- Numpad 3 - AutoFlyHack (Equip and bind the glider), first click "Macro Key" - on, second click "Macro Key" - off
 
-You can fly the entire map up and down on one strip of stamina: climb higher, jump and press "Macro Key"
+You can fly the entire map along and across on one strip of stamina: climb higher, jump and press "Macro Key"
 
- - Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
- - Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
- - Numpad 6 - FRIGG Shift+LButton (Test)
- - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride the surfboard on the ground)
- - Numpad 8 - Samir Dash jerky walking [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
- - Numpad 9 - Nemesis Air hold (While in the air, hold "Macro Key")
- - NumpadAdd - Diluc Vertical Flight (Equip and Bind Glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
- - Alt + Numpad 1 - SHIRO Chakram
- - Alt + Numpad 2 - Karasuma drill (Test) (Equip and Bind Glider)
+- Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
+- Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
+- Numpad 6 - FRIGG Shift+LButton (Test)
+- Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride a surfboard on the ground)
+- Numpad 8 - Samir Dash walking jerkily [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
+- Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
+- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
+- Alt + Numpad 1 - SHIRO Chakram
+- Alt + Numpad 2 - Karasuma drill (Test) (Equip and bind the glider)
 
 </details>
 
 
 <details>
 <summary>Configuration file</summary>
-The folder contains the file "data\tofuConfig.ini", you can configure all the buttons and disable unnecessary functionality
+There is a file "data\tofuConfig.ini" in the folder, you can configure all the buttons and disable the functionality you don't need
 </details>
 
 
 <details>
 <summary>Security</summary>
 
-It is difficult to briefly explain how AutoHotkey and anti-cheats work, everything will be detailed later.
+It is difficult to briefly explain how AutoHotkey and anti-cheats work, everything will be in detail later.
 
-Crutches don't help much. There are 3 items in the configuration file "data\tofuConfig.ini"
+Crutches that don't help much. There are 3 items in the configuration file "data\tofuConfig.ini"
 
- - ScWinrenamer=1 Window Renamer
- - ScRenamer=0 Script Renamer
- - ScHachCh=0 Hash changer
+- ScWinrenamer=1 Window Renamer
+- ScRenamer=0 Script Renamer
+- ScHachCh=0 Hash changer
 </details>
 
 <details>
 <summary>Problems</summary>
 The script does not run \ Runs but nothing works at all?
 
- - Main reason, I use "AutoHotkeyU64.exe" 64 bit Unicode version with Cyrillic support. You have a different version. You need to uninstall AutoHotkey and install following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
- - Something is preventing the script from working properly. Add to antivirus exclusion.
+- The main reason I use "AutoHotkeyU64.exe " 64-bit Unicode version with Cyrillic support. You have a different version. You need to remove AutoHotkey and install it following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
+- Something is interfering with the correct operation of the script. Add to the antivirus exception.
 
 Some function does not work correctly, does not work at all.
 
- - Probably a test function, you need to report a problem by opening a ticket on Github and describing in detail what and how.
+- Probably a test function, you need to report the problem by opening a ticket on Github and describing in detail what and how.
 </details>
