@@ -154,6 +154,16 @@ __V - Macro Key__
  - ScWinrenamer=1 Ренеймер окна
  - ScRenamer=0 Ренеймер скрипта
  - ScHachCh=0 Хеш ченжер
+
+В теории я бы в исполняемом файле "AutoHotkeyU64.exe" вычистил упоминания об AHK через "Resource_hacker": Имя, описание, значок и тд. 
+
+Далее прогнать измененный файл через "VMprotect". 
+
+Далее переименовать исполняемый файл в "SmackMyAss.exe" и сменить расширение "TOFu.ahk" на "TOFu.1337Flex" открыть с помощью "SmackMyAss.exe".  
+
+Выставить "ScWinrenamer" "ScRenamer" "ScHachCh" на "1", отказ от "UseControlSendVar" значение "0"
+
+Еще что-то...
 </details>
 
 <details>
