@@ -79,6 +79,7 @@ Open "data\tofuConfig.ini" configure the default macro by default "OldMacroBackV
 - 2 - AFK surfer's achievement, sticking of the "W" and "A" buttons
 - 3 - AFK farming on Hilda, spam "Click" every 5 sec
 - 4 - AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
+- 5 - AFK farming, spam "F" walking in circles "W" and "S", 5 seconds forward, 5 seconds back
 
 Specific macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboard)
 
@@ -124,7 +125,7 @@ By pressing the "Macro Key", the selected macro is launched below:
 - Numpad 2 - InventoryClicker(15ms) - Spamming a mouse click faster.
 - Numpad 3 - AutoFlyHack (Equip and bind the glider), first click "Macro Key" - on, second click "Macro Key" - off
 
-You can fly the entire map along and across on one strip of stamina: climb higher, jump and press "Macro Key"
+You can fly the entire map lengthwise and across on one strip of stamina: climb higher, jump and press "Macro Key"
 
 - Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
 - Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
