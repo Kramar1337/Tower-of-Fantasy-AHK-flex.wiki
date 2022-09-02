@@ -112,6 +112,8 @@ __4 - Абузный полет__
 
 Как биндить? В игре ставим гаджет глайдер в удобный нам слот, открываем "data\debug\VirtualCodeKeys.ahk" нажимаем на кнопку которая использует глайдер и получаем виртуальный код, жмем "Copy" и вставляем в "data\tofuConfig.ini" параметр "key_flyhackGajetKey= виртуальный номер клавиши"
 
+Или найти виртуальный код тут - [Виртуальные коды](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
+
 В игре просто удерживаем кнопку "4" и мы висим в воздухе (медленно падаем)
 
 __V - Macro Key__
@@ -135,12 +137,18 @@ __V - Macro Key__
  - Alt + Numpad 1 - SHIRO Chakram
  - Alt + Numpad 2 - Karasuma drill (Test) (Экипировать и забиндить глайдер)
 
+Открываем "data\tofuConfig.ini" бинд "key_flyhackGajetKey=vk52"
+
+[Виртуальные коды](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) для "data\tofuConfig.ini"
+
 </details>
 
 
 <details>
 <summary>Конфигурационный файл</summary>
 В папке есть файл "data\tofuConfig.ini", можно настроить все кнопки и отключить не нужный функционал
+
+[Виртуальные коды](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
 </details>
 
 
