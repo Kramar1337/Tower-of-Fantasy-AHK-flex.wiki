@@ -70,18 +70,20 @@ We clamp the "F" button: the script spams the "F" button
 
 __F4 - *Slot for specific macros__
 
-There will be rare, useless, specific macros lying here. Some macros can work with a minimized window. I went into the game, pressed "F4", cut the FPS (for example, RTSS, 10FPS norms) and went to play another game. VLC player conflicts for some reason. I do not recommend going to games with a good anti-cheat.
+There will be rare, useless, specific macros lying here. Some macros can work with a minimized window. I went into the game, pressed "F4", cut the FPS (for example, RTSS, 10FPS norms) and went to play another game. I do not recommend going to games with a good anti-cheat.
+Items marked "CS" can work even if the game is not in the foreground.
 
 Open "data\tofuConfig.ini" configure the default macro by default "OldMacroBackVar=1"
 
-- 0 - Disable
-- 1 - AFK farming, spam "F" every 5 sec
-- 2 - AFK surfer's achievement, sticking of the "W" and "A" buttons
-- 3 - AFK farming on Hilda, spam "Click" every 5 sec
-- 4 - AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
-- 5 - AFK farming, spam "F" walking in circles "W" and "S", 5 seconds forward, 5 seconds back
+Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboard)
 
-Specific macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboard)
+- 0 - Disable
+- 1 - *CS AFK farming, spam "F" every 5 sec
+- 2 - *CS AFK surfer's achievement, sticking of the "W" and "A" buttons
+- 3 - *CS AFK farming on Hilda, spam "Click" every 3 sec (Honey Farm? Mounts?)
+- 4 - *CS AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
+- 5 - *CS AFK farming, spam "F" walking in circles "W" and "S", 5 seconds forward, 5 seconds back
+- 6 - *SI AFK farming, Friendship coin Farm, you need < 30 pitches to work (Just be in the world and press F4, the script will open the menu itself, submit a search, accept the game, turn on the autoboy, wait for completion, start all over again. Tested on 1080 and 1440 resolution, All 16 by 9 should work. If the pitch is more than 30 or if there is a disconnection from the server, the script will get stuck and start to blunt)
 
 __F9 - Automatically accept the lobby__
 
@@ -114,6 +116,8 @@ A legal fly hack? They will allow you to hang in the air and slowly fall. There 
 
 How to bind? In the game, we put the glider gadget in a slot convenient for us, open "data\debug\ VirtualCodeKeys.ahk", click on the button that uses the glider and get a virtual code, click "Copy" and paste the parameter "key_flyhackGajetKey= virtual key number" into "data\tofuConfig.ini"
 
+Or find a virtual code here - [Virtual Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes )
+
 In the game, just hold down the "4" button and we hang in the air (slowly falling)
 
 __V - Macro Key__
@@ -125,7 +129,7 @@ By pressing the "Macro Key", the selected macro is launched below:
 - Numpad 2 - InventoryClicker(15ms) - Spamming a mouse click faster.
 - Numpad 3 - AutoFlyHack (Equip and bind the glider), first click "Macro Key" - on, second click "Macro Key" - off
 
-You can fly the entire map lengthwise and across on one strip of stamina: climb higher, jump and press "Macro Key"
+You can fly the entire map along and across on one strip of stamina: climb higher, jump and press "Macro Key"
 
 - Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
 - Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
@@ -137,12 +141,18 @@ You can fly the entire map lengthwise and across on one strip of stamina: climb 
 - Alt + Numpad 1 - SHIRO Chakram
 - Alt + Numpad 2 - Karasuma drill (Test) (Equip and bind the glider)
 
+Open "data\tofuConfig.ini" bind "key_flyhackGajetKey=vk52"
+
+[Virtual Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes ) for "data\tofuConfig.ini"
+
 </details>
 
 
 <details>
 <summary>Configuration file</summary>
 There is a file "data\tofuConfig.ini" in the folder, you can configure all the buttons and disable the functionality you don't need
+
+[Virtual Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes )
 </details>
 
 
@@ -156,6 +166,16 @@ Crutches that don't help much. There are 3 items in the configuration file "data
 - ScWinrenamer=1 Window Renamer
 - ScRenamer=0 Script Renamer
 - ScHachCh=0 Hash changer
+
+In theory I would be in an executable file "AutoHotkeyU64.exe " I cleaned up mentions of AHK through "Resource_hacker": Name, description, icon, etc.
+
+Next, run the modified file through "VMProtect".
+
+Then rename the executable file to "SmackMyAss.exe " and change the extension "TOFu.ahk" to "TOFu.1337Flex" open with "SmackMyAss.exe ".
+
+Set "ScWinrenamer" "ScRenamer" "ScHachCh" to "1", rejecting "UseControlSendVar" to "0"
+
+Something else...
 </details>
 
 <details>
