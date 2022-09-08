@@ -1,5 +1,4 @@
 *Automatic translation
-
 Click on the item to get a detailed description below.
 
 <details>
@@ -84,6 +83,10 @@ Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboa
 - 4 - *CS AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
 - 5 - *CS AFK farming, spam "F" walking in circles "W" and "S", 5 seconds forward, 5 seconds back
 - 6 - *SI AFK farming, Friendship coin Farm, you need < 30 pitches to work (Just be in the world and press F4, the script will open the menu itself, submit a search, accept the game, turn on the autoboy, wait for completion, start all over again. Tested on 1080 and 1440 resolution, All 16 by 9 should work. If the pitch is more than 30 or if there is a disconnection from the server, the script will get stuck and start to blunt)
+- 7 - *SI AFK farming, Farm Frontier (Friendship, experience, materials. To work, press "F4" and select a slot. The script itself will submit a search and so on. If no one presses the switch, the script will stand for an extra 9 minutes. Asist+, Autoboy+, Reconnect+. Walks are not spent on the fact that Asist +, tested for 1440p and 900p)
+- 8 - *SI AFK farming, Farm tickets in an amusement park. We get on the horse and press "F4"
+
+*Farm stuff works well on the "VMware workstation" virtual machine, possibly on "VirtualBox"
 
 __F9 - Automatically accept the lobby__
 
@@ -139,7 +142,8 @@ You can fly the entire map along and across on one strip of stamina: climb highe
 - Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
 - NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
 - Alt + Numpad 1 - SHIRO Chakram
-- Alt + Numpad 2 - Karasuma drill (Test) (Equip and bind the glider)
+- Alt + Numpad 2 - Karasuma drill (Equip and bind the glider)
+- Alt + Numpad 3 - Nemesis 2NH
 
 Open "data\tofuConfig.ini" bind "key_flyhackGajetKey=vk52"
 
@@ -166,14 +170,19 @@ Crutches that don't help much. There are 3 items in the configuration file "data
 - ScWinrenamer=1 Window Renamer
 - ScRenamer=0 Script Renamer
 - ScHachCh=0 Hash changer
+- ScRandomTime=0 Randomizer
 
 In theory I would be in an executable file "AutoHotkeyU64.exe " I cleaned up mentions of AHK through "Resource_hacker": Name, description, icon, etc.
 
-Next, run the modified file through "VMProtect".
+Then run the modified file through "VMProtect".
 
-Then rename the executable file to "SmackMyAss.exe " and change the extension "TOFu.ahk" to "TOFu.1337Flex" open with "SmackMyAss.exe ".
+Then rename the executable file to "SmackMyAss.exe " and change the extension "TOFu.ahk" to "TOFu.1337Flex" open with "SmackMyAss.exe "
 
-Set "ScWinrenamer" "ScRenamer" "ScHachCh" to "1", rejecting "UseControlSendVar" to "0"
+Set "ScWinrenamer" "ScRenamer" "ScHachCh" "ScRandomTime" to "1", rejecting "UseControlSendVar" to "0"
+
+Interpreter + script on a flash drive, run before the game and extract
+
+The chance of being caught is 0.0000000001%
 
 Something else...
 </details>
