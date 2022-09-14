@@ -31,6 +31,8 @@
  - Pause-Play - Приостановить - возобновить работу AHK
  - Сreate AHK shortcut - Создать ярлык на рабочем столе
  - ForceUpdate - Перекачать скрипт и импортировать настройки (по сути - обновление)
+ - Global client - Скрипт будет работать в глобальной версии игры
+ - China client - Скрипт будет работать в китайской версии игры
  - Exit - Завершить работу AHK
 </details>
 
@@ -140,9 +142,10 @@ __V - Macro Key__
  - Numpad 8 - Samir Dash ходьба рывками [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
  - Numpad 9 - Nemesis Air hold (Находясь в воздухе удерживать "Macro Key")
  - NumpadAdd - Diluc Vertical Flight (Экипировать и забиндить глайдер) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
- - Alt + Numpad 1 - SHIRO Chakram
- - Alt + Numpad 2 - Karasuma drill (Экипировать и забиндить глайдер)
+ - Alt + Numpad 1 - SHIRO Chakram (Settings => Basic => Hit Frame - OFF)
+ - Alt + Numpad 2 - Karasuma drill (Экипировать и забиндить глайдер. Male + Hit Frame OFF + Manual camera)
  - Alt + Numpad 3 - Nemesis 2NH
+ - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0)
 
 Открываем "data\tofuConfig.ini" бинд "key_flyhackGajetKey=vk52"
 
@@ -164,7 +167,7 @@ __V - Macro Key__
 
 Сложно кратко объяснить как работает AutoHotkey и античиты, позже подробно все будет.
 
-Костыли которые мало чем помогают. В конфигурационном файле "data\tofuConfig.ini" есть 3 пункта 
+Костыли которые мало чем помогают. В конфигурационном файле "data\tofuConfig.ini" есть 4 пункта 
 
  - ScWinrenamer=1 Ренеймер окна
  - ScRenamer=0 Ренеймер скрипта
