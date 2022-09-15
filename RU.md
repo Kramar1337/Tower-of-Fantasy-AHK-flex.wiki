@@ -146,6 +146,7 @@ __V - Macro Key__
  - Alt + Numpad 2 - Karasuma drill (Экипировать и забиндить глайдер. Male + Hit Frame OFF + Manual camera)
  - Alt + Numpad 3 - Nemesis 2NH
  - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0)
+ - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
 
 Открываем "data\tofuConfig.ini" бинд "key_flyhackGajetKey=vk52"
 
