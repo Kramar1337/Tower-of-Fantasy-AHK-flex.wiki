@@ -147,6 +147,8 @@ __V - Macro Key__
  - Alt + Numpad 3 - Nemesis 2NH
  - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0)
  - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
+ - Alt + Numpad 6 - Claudia long jump[Youtube](https://youtu.be/5pifo1iYAG8?t=171)
+На разных ПК с разным пингом и разным ФПС нужна разная задержка. Дефолтная задержка "275", для настроек открываем "tofuConfig.ini" ставим "ClaudiaJumpVar=0" и в игре калибруем значение стрелками вверх вниз, идеальное значение записываем в "tofuConfig.ini"
 
 Открываем "data\tofuConfig.ini" бинд "key_flyhackGajetKey=vk52"
 
