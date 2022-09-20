@@ -155,6 +155,12 @@ __V - Macro Key__
 
 [Виртуальные коды](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) для "data\tofuConfig.ini"
 
+__N - Claudia long jump__
+
+Все тоже самое только отдельной кнопкой
+
+Бинд кнопки "key_ClaudiaLongJumpOth=N", Включение отключение "Checkbox1ClaudiaLongJumpOth=0"
+
 </details>
 
 
