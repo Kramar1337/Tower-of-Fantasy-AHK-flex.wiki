@@ -31,10 +31,12 @@ You can re-bind to "data\tofuConfig.ini"
 
 - Reload - Reloads the script
 - Pause-Play - Pause - Resume AHK
-- Create AHK shortcut - Create desktop shortcut
-- forceUpdate - Download the script and import settings (in fact - update)
 - Global client - The script will work in the global version of the game
 - China client - The script will work in the Chinese version of the game
+- forceUpdate - Download the script and import the settings (in fact - update)
+- Reconnect client - Disable the Internet for the game for 1 sec, configure the parameter "GameDirFirewall="
+- Freeze game settings - Change the attributes "Input.ini" and "GameUserSettings.ini" to "read-only"
+- Create AHK shortcut - Create a shortcut on the desktop
 - Exit - Shut down AHK
 </details>
 
@@ -85,9 +87,10 @@ Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboa
 - 3 - *CS AFK farming on Hilda, spam "Click" every 3 sec (Honey Farm? Mounts?)
 - 4 - *CS AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
 - 5 - *CS AFK farming, spam "F" walking in circles "W" and "S", 5 seconds forward, 5 seconds back
-- 6 - *SI AFK farming, Friendship coin Farm, you need < 30 resin to work (Just be in the world and press F4, the script will open the menu itself, submit a search, accept the game, turn on the autoboy, wait for completion, start all over again. Tested on 1080 and 1440 resolution, All 16 by 9 should work. If the pitch is more than 30 or if there is a disconnection from the server, the script will get stuck and start to blunt)
+- 6 - *SI AFK farming, Friendship coin Farm, you need < 30 pitches to work (Just be in the world and press F4, the script will open the menu itself, submit a search, accept the game, turn on the autoboy, wait for completion, start all over again. Tested on 1080 and 1440 resolution, All 16 by 9 should work. If the pitch is more than 30 or if there is a disconnection from the server, the script will get stuck and start to blunt)
 - 7 - *SI AFK farming, Farm Frontier (Friendship, experience, materials. To work, press "F4" and select a slot. The script itself will submit a search and so on. If no one presses the switch, the script will stand for an extra 9 minutes. Asist+, Autoboy+, Reconnect+. Walks are not spent on the fact that Asist +, tested for 1440p and 900p)
 - 8 - *SI AFK farming, Farm tickets in an amusement park. We get on the horse and press "F4"
+- 9 - *SI AFK farming, PVP. Open the PVP menu, press "F4" and the script plays PVP. Defeats bots, loses to players.
 
 *Farm stuff works well on the "VMware workstation" virtual machine, possibly on "VirtualBox"
 
@@ -143,19 +146,26 @@ You can fly the entire map along and across on one strip of stamina: climb highe
 - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride a surfboard on the ground)
 - Numpad 8 - Samir Dash walking jerkily [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
 - Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
-- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
+- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
 - Alt + Numpad 1 - SHIRO Chakram (Settings => Basic => Hit Frame - OFF)
 - Alt + Numpad 2 - Karasuma drill (Equip and bind the glider. Male + Hit Frame OFF + Manual camera)
 - Alt + Numpad 3 - Nemesis 2NH
 - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0)
 - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
-- Alt + Numpad 6 - Claudia long jump [Youtube](https://youtu.be/5pifo1iYAG8?t=171)
+- Alt + Numpad 6 - Claudia long jump [Youtube](https://youtu.be/5pifo1iYAG8?t=171 )
+- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind the jetpack). Flight to Coco Riter.
 
-Different PCs with different ping and different FPS need different latency. Default delay is "275", for settings, open "tofuConfig.ini", set "ClaudiaJumpVar=0" and calibrate the value with the up-down arrows in the game, write the ideal value to "tofuConfig.ini"
+Different PCs with different ping and different FPS need different latency. The default delay is "275", for the settings, open "tofuConfig.ini", set "ClaudiaJumpVar=0" and calibrate the value with the up-down arrows in the game, write the ideal value to "tofuConfig.ini"
 
 Open "data\tofuConfig.ini" bind "key_flyhackGajetKey=vk52"
 
 [Virtual Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes ) for "data\tofuConfig.ini"
+
+__N - Claudia long jump__
+
+Everything is the same only with a separate button
+
+The bind of the button "key_ClaudiaLongJumpOth=N", Enabling disabling "Checkbox1ClaudiaLongJumpOth=0"
 
 </details>
 
@@ -182,11 +192,11 @@ Crutches that don't help much. There are 4 items in the configuration file "data
 
 In theory I would be in an executable file "AutoHotkeyU64.exe " I cleaned up mentions of AHK through "Resource_hacker": Name, description, icon, etc.
 
-Next, run the modified file through "VMProtect".
+Then run the modified file through "VMProtect".
 
 Then rename the executable file to "SmackMyAss.exe " and change the extension "TOFu.ahk" to "TOFu.1337Flex" open with "SmackMyAss.exe "
 
-Set "ScWinrenamer" "ScRenamer" "ScHachCh" "ScRandomTime" to "1", rejecting "UseControlSendVar" to "0"
+Set "ScWinrenamer" "ScRenamer" "schachch" "ScRandomTime" to "1", rejecting "UseControlSendVar" to "0"
 
 Interpreter + script on a flash drive, run before the game and extract
 
@@ -198,11 +208,3 @@ Something else...
 <details>
 <summary>Problems</summary>
 The script does not run \ Runs but nothing works at all?
-
-- The main reason I use "AutoHotkeyU64.exe " 64-bit Unicode version with Cyrillic support. You have a different version. You need to remove AutoHotkey and install it following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
-- Something is interfering with the correct operation of the script. Add to the antivirus exception.
-
-Some function does not work correctly, does not work at all.
-
-- Probably a test function, you need to report the problem by opening a ticket on Github and describing in detail what and how.
-</details>
