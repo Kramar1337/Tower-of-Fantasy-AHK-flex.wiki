@@ -211,3 +211,11 @@ Something else...
 <details>
 <summary>Problems</summary>
 The script does not run \ Runs but nothing works at all?
+
+- The main reason I use "AutoHotkeyU64.exe " 64-bit Unicode version with Cyrillic support. You have a different version. You need to remove AutoHotkey and install it following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
+- Something is interfering with the correct operation of the script. Add to the antivirus exception.
+
+Some function does not work correctly, does not work at all.
+
+- Probably a test function, you need to report the problem by opening a ticket on Github and describing in detail what and how.
+</details>
