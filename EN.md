@@ -1,5 +1,3 @@
-*Automatic translation
-
 Click on the item to get a detailed description below.
 
 <details>
@@ -22,7 +20,7 @@ Click on the item to get a detailed description below.
 You can re-bind to "data\tofuConfig.ini"
 
 - End - Shut down AHK
-- PgUp - Suspend - Resume AHK
+- PgDn - Suspend - Resume AHK
 
 </details>
 
@@ -34,7 +32,7 @@ You can re-bind to "data\tofuConfig.ini"
 - Global client - The script will work in the global version of the game
 - China client - The script will work in the Chinese version of the game
 - forceUpdate - Download the script and import the settings (in fact - update)
-- Reconnect client - Disable the Internet for the game for 1 sec, configure the parameter "GameDirFirewall="
+- Reconnect client - Disconnect the Internet for the game for 1 sec. You need to configure the parameter "GameDirFirewall="
 - Freeze game settings - Change the attributes "Input.ini" and "GameUserSettings.ini" to "read-only"
 - Create AHK shortcut - Create a shortcut on the desktop
 - Exit - Shut down AHK
@@ -74,7 +72,7 @@ We clamp the "F" button: the script spams the "F" button
 
 __F4 - *Slot for specific macros__
 
-There will be rare, useless, specific macros lying here. Some macros can work with a minimized window. I went into the game, pressed "F4", cut the FPS (for example, RTSS, 10FPS norms) and went to play another game. I do not recommend going to games with a good anti-cheat.
+There will be rare, useless, specific macros lying here. Some macros may work with an inactive window. I went into the game, pressed "F4", cut the FPS (for example, RTSS, 10FPS norms) and went to play another game. I do not recommend going to games with a good anti-cheat.
 Items marked "CS" can work even if the game is not in the foreground.
 
 Open "data\tofuConfig.ini" configure the default macro by default "OldMacroBackVar=1"
@@ -87,18 +85,21 @@ Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboa
 - 3 - *CS AFK farming on Hilda, spam "Click" every 3 sec (Honey Farm? Mounts?)
 - 4 - *CS AFK farming, spam "F" sticking buttons "W" and "A". Garnet Farm(-75, -845)
 - 5 - *CS AFK farming, spam "F" walking in circles "W" and "S", 5 seconds forward, 5 seconds back
-- 6 - *SI AFK farming, Friendship coin Farm, you need < 30 pitches to work (Just be in the world and press F4, the script will open the menu itself, submit a search, accept the game, turn on the autoboy, wait for completion, start all over again. Tested on 1080 and 1440 resolution, All 16 by 9 should work. If the pitch is more than 30 or if there is a disconnection from the server, the script will get stuck and start to blunt)
-- 7 - *SI AFK farming, Farm Frontier (Friendship, experience, materials. To work, press "F4" and select a slot. The script itself will submit a search and so on. If no one presses the switch, the script will stand for an extra 9 minutes. Asist+, Autoboy+, Reconnect+. Walks are not spent on the fact that Asist +, tested for 1440p and 900p)
-- 8 - *SI AFK farming, Farm tickets in an amusement park. We get on the horse and press "F4"
+- 6 - *SI AFK farming, outdated function, I do not recommend using.
+- 7 - *SI AFK farming, Farm Frontier (Friendship, experience, materials. To work, press "F4" and select a slot. The script itself will submit a search and so on. Asist+, Autoboy+, Reconnect+. Auto mode and manual mode "FrontierTextSearch=1")
+- 8 - *SI AFK farming, Farm tickets in the amusement park. We get on the horse and press "F4"
 - 9 - *SI AFK farming, PVP. Open the PVP menu, press "F4" and the script plays PVP. Defeats bots, loses to players.
+- 10 - *CS AFK Farming, AFK Ene Hold. He stands still and hits with a hammer
+- 11 - Camera distance. Always move the camera away
+- 12 - *CS AFK farming, achievement climber. The elevator does not allow you to use the achivka? Stand against the wall and the script itself will crawl along the wall and cancel. Don't forget to enable automatic climbing in the settings.
 
-*Farm stuff works well on the "VMware workstation" virtual machine, possibly on "VirtualBox"
+*Farm stuff works well on the "VMware workstation" virtual machine, possibly on "VirtualBox" (° ʖ °)
 
 __F9 - Automatically accept the lobby__
 
-When the online subsides, the selection of players in the dungeon will take a long time, the script clicks on the "Accept" item
+When the online subsides, the selection of players in the dungeon will take a long time, the script will look for an orange stripe and accept the game.
 
-The first click - the script clicks in the center of the screen every 5 seconds
+The first click is to launch the assepter
 
 Pressing again - the script will stop
 
@@ -113,11 +114,11 @@ Mode "0" response delay 180ms, less likely to conflict with chat
 
 The "1" mode prevents you from writing to the chat, but it skips dialogs more effectively (rerollers will be happy)
 
-PgUp - Suspend - resume AHK, will help solve the problem with the chat
+PgDn - Suspend - resume AHK, will help solve the problem with the chat
 
 __X - Endless Climbing__
 
-The name speaks for itself. The main feature of the script, the basis of the basics!, perfectly measured the timings, after using the script, it will not be possible to play without a script, very addictive. It will not be as effective on inclined surfaces.
+The name speaks for itself. The main feature of the script, the basis of the basics!, perfectly measured the timings, after using the script, it will not be possible to play without a script, very addictive. It does not work as efficiently on inclined surfaces.
 
 __4 - Abuzny flight__
 
@@ -133,7 +134,7 @@ __V - Macro Key__
 
 By pressing the "Macro Key", the selected macro is launched below:
 
-- Numpad 0 - Off (unlock the Macro Key button)
+- Numpad 0 - Off
 - Numpad 1 - AutoAttack(70ms) - Just spamming a mouse click (it can't be faster, it kicks from the server when the server freezes)
 - Numpad 2 - InventoryClicker(15ms) - Spamming a mouse click faster.
 - Numpad 3 - AutoFlyHack (Equip and bind the glider), first click "Macro Key" - on, second click "Macro Key" - off
@@ -142,20 +143,22 @@ You can fly the entire map along and across on one strip of stamina: climb highe
 
 - Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
 - Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
-- Numpad 6 - FRIGG Shift+LButton (Test)
+- Numpad 6 - FRIGG Shift+LButton
 - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride a surfboard on the ground)
 - Numpad 8 - Samir Dash walking jerkily [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
 - Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
 - NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
-- Alt + Numpad 1 - SHIRO Chakram (Settings => Basic => Hit Frame - OFF)
+- Alt + Numpad 1 - Samir (high jump and spam attacks)
 - Alt + Numpad 2 - Karasuma drill (Equip and bind the glider. Male + Hit Frame OFF + Manual camera)
-- Alt + Numpad 3 - Nemesis 2NH
-- Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0)
+- Alt + Numpad 3 - Nemesis
+2NH - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0 )
 - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
-- Alt + Numpad 6 - Claudia long jump [Youtube](https://youtu.be/5pifo1iYAG8?t=171 )
-- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind the jetpack). Flight to Coco Riter.
+- Alt + Numpad 6 - Claudia long jump [Youtube](https://youtu.be/5pifo1iYAG8?t=171 ), configure "ClaudiaJumpVar=0"
+- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind jetpack). Flight to Coco Riter.
+- Alt + Numpad 8 - SHIRO Chakram (Settings => Basic => Hit Frame - OFF)
+- Alt + Numpad 9 - Alyss long jump (Flies worse than Claudia), set "AlyssJumpVar=0"
 
-Different PCs with different ping and different FPS need different latency. The default delay is "275", for the settings, open "tofuConfig.ini", set "ClaudiaJumpVar=0" and calibrate the value with the up-down arrows in the game, write the ideal value to "tofuConfig.ini"
+Different PCs with different ping and different FPS need different latency. Default delay is "315", for settings, open "tofuConfig.ini", set "ClaudiaJumpVar=0" and calibrate the value with the up-down arrows in the game, write the ideal value in "tofuConfig.ini"
 
 Open "data\tofuConfig.ini" bind "key_flyhackGajetKey=vk52"
 
@@ -208,11 +211,3 @@ Something else...
 <details>
 <summary>Problems</summary>
 The script does not run \ Runs but nothing works at all?
-
-- The main reason I use "AutoHotkeyU64.exe " 64-bit Unicode version with Cyrillic support. You have a different version. You need to remove AutoHotkey and install it following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
-- Something is interfering with the correct operation of the script. Add to the antivirus exception.
-
-Some function does not work correctly, does not work at all.
-
-- Probably a test function, you need to report the problem by opening a ticket on Github and describing in detail what and how.
-</details>
