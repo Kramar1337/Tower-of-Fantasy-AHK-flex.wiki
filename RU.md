@@ -149,7 +149,7 @@ __V - Macro Key__
  - Numpad 9 - Nemesis Air hold (Находясь в воздухе удерживать "Macro Key")
  - NumpadAdd - Diluc Vertical Flight (Экипировать и забиндить глайдер) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
  - NumpadSub - Click Hold, зажать клик мыши (Если "UseControlSendVar=1" прострел окна через 500 мс)
- - Alt + Numpad 0 - Lin hold
+ - Alt + Numpad 0 - Lin hold [Youtube](https://www.youtube.com/watch?v=SiNaSr4MjXo)
  - Alt + Numpad 1 - Samir (высокий прыжок и спам атаки)
  - Alt + Numpad 2 - Karasuma drill (Экипировать и забиндить глайдер. Male + Hit Frame OFF + Manual camera)
  - Alt + Numpad 3 - Nemesis 2NH
