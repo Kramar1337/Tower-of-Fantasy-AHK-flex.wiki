@@ -148,6 +148,8 @@ You can fly the entire map along and across on one strip of stamina: climb highe
 - Numpad 8 - Samir Dash walking jerkily [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
 - Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
 - NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
+- NumpadSub - Click Hold
+- Alt + Numpad 0 - Lin hold [Youtube](https://www.youtube.com/watch?v=SiNaSr4MjXo)
 - Alt + Numpad 1 - Samir (high jump and spam attacks)
 - Alt + Numpad 2 - Karasuma drill (Equip and bind the glider. Male + Hit Frame OFF + Manual camera)
 - Alt + Numpad 3 - Nemesis
