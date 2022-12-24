@@ -1,3 +1,5 @@
+Translate Yandex
+
 Click on the item to get a detailed description below.
 
 <details>
@@ -89,9 +91,10 @@ Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboa
 - 7 - *SI AFK farming, Farm Frontier (Friendship, experience, materials. To work, press "F4" and select a slot. The script itself will submit a search and so on. Asist+, Autoboy+, Reconnect+. Auto mode and manual mode "FrontierTextSearch=1")
 - 8 - *SI AFK farming, Farm tickets in the amusement park. We get on the horse and press "F4"
 - 9 - *SI AFK farming, PVP. Open the PVP menu, press "F4" and the script plays PVP. Defeats bots, loses to players.
-- 10 - *CS AFK Farming, AFK Ene Hold. He stands still and hits with a hammer
+- 10 - *CS AFK Farming, AFK Ene Hold. He stands still and strikes with a hammer
 - 11 - Camera distance. Always move the camera away
 - 12 - *CS AFK farming, achievement climber. The elevator does not allow you to use the achivka? Stand against the wall and the script itself will crawl along the wall and cancel. Don't forget to enable automatic climbing in the settings.
+- 13 - *SI AFK farming, Fishing. Turn on the script and start fishing, the script will catch the fish itself and continue fishing by itself.
 
 *Farm stuff works well on the "VMware workstation" virtual machine, possibly on "VirtualBox" (° ʖ °)
 
@@ -147,20 +150,20 @@ You can fly the entire map along and across on one strip of stamina: climb highe
 - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride a surfboard on the ground)
 - Numpad 8 - Samir Dash walking jerkily [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
 - Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
-- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
-- NumpadSub - Click Hold
-- Alt + Numpad 0 - Lin hold [Youtube](https://www.youtube.com/watch?v=SiNaSr4MjXo)
+- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
+- NumpadSub - Click Hold, hold down the mouse click (If "UseControlSendVar=1" the window shot through 500 ms)
+- Alt + Numpad 0 - Lin hold [Youtube](https://www.youtube.com/watch?v=SiNaSr4MjXo )
 - Alt + Numpad 1 - Samir (high jump and spam attacks)
-- Alt + Numpad 2 - Karasuma drill (Equip and bind the glider. Male + Hit Frame OFF + Manual camera)
+- Alt + Numpad 2 - Lyra God Mod + Car Factory?
 - Alt + Numpad 3 - Nemesis
 2NH - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0 )
 - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
 - Alt + Numpad 6 - Claudia long jump [Youtube](https://youtu.be/5pifo1iYAG8?t=171 ), configure "ClaudiaJumpVar=0"
-- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind jetpack). Flight to Coco Riter.
+- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind the jetpack). Flight to Coco Riter.
 - Alt + Numpad 8 - SHIRO Chakram (Settings => Basic => Hit Frame - OFF)
-- Alt + Numpad 9 - Alyss long jump (Flies worse than Claudia), set "AlyssJumpVar=0"
+- Alt + Numpad 9 - Alyss long jump (Flies worse than Claudia), configure "AlyssJumpVar=0"
 
-Different PCs with different ping and different FPS need different latency. Default delay is "315", for settings, open "tofuConfig.ini", set "ClaudiaJumpVar=0" and calibrate the value with the up-down arrows in the game, write the ideal value in "tofuConfig.ini"
+Different PCs with different ping and different FPS need different latency. The default delay is "315", for the settings, open "tofuConfig.ini", set "ClaudiaJumpVar=0" and calibrate the value with the up-down arrows in the game, write the ideal value to "tofuConfig.ini"
 
 Open "data\tofuConfig.ini" bind "key_flyhackGajetKey=vk52"
 
