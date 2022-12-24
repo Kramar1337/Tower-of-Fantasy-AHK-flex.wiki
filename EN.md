@@ -154,7 +154,7 @@ You can fly the entire map along and across on one strip of stamina: climb highe
 - NumpadSub - Click Hold, hold down the mouse click (If "UseControlSendVar=1" the window shot through 500 ms)
 - Alt + Numpad 0 - Lin hold [Youtube](https://www.youtube.com/watch?v=SiNaSr4MjXo )
 - Alt + Numpad 1 - Samir (high jump and spam attacks)
-- Alt + Numpad 2 - Lyra God Mod + Car Factory?
+- Alt + Numpad 2 - Lyra God Mod
 - Alt + Numpad 3 - Nemesis
 2NH - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0 )
 - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
