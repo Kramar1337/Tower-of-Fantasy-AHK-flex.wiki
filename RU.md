@@ -31,9 +31,7 @@
  - Pause-Play - Приостановить - возобновить работу AHK
  - ForceUpdate - Перекачать скрипт и импортировать настройки (по сути - обновление)
  - Reconnect client - Отключить интернет для игры на 1 сек. Необходимо настроить параметр "GameDirFirewall="
- - Game settings - Дополнительные настройки: 
-  + Заморозка \ Разморозка настроек
-  + Переключить игру в [Directx 12 \ Directx 11](https://www.reddit.com/r/TowerofFantasy/comments/z6h5vp/guide_to_enabling_dx12_and_raytracing/)
+ - Game settings - Дополнительные настройки: Заморозка настроек, Переключить игру в [Directx 12 \ Directx 11](https://www.reddit.com/r/TowerofFantasy/comments/z6h5vp/guide_to_enabling_dx12_and_raytracing/)
  - Сreate AHK shortcut - Создать ярлык на рабочем столе
  - Exit - Завершить работу AHK
 </details>
