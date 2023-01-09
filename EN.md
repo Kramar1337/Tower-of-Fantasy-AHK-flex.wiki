@@ -31,11 +31,9 @@ You can re-bind to "data\tofuConfig.ini"
 
 - Reload - Reloads the script
 - Pause-Play - Pause - Resume AHK
-- Global client - The script will work in the global version of the game
-- China client - The script will work in the Chinese version of the game
 - forceUpdate - Download the script and import the settings (in fact - update)
-- Reconnect client - Disconnect the Internet for the game for 1 sec. You need to configure the parameter "GameDirFirewall="
-- Freeze game settings - Change the attributes "Input.ini" and "GameUserSettings.ini" to "read-only"
+- Reconnect client - Disable the Internet for the game for 1 sec. You need to configure the parameter "GameDirFirewall="
+- Game settings - Additional settings: Freeze settings, Switch the game to [Directx 12 \ Directx 11](https://www.reddit.com/r/TowerofFantasy/comments/z6h5vp/guide_to_enabling_dx12_and_raytracing /)
 - Create AHK shortcut - Create a shortcut on the desktop
 - Exit - Shut down AHK
 </details>
@@ -52,6 +50,8 @@ Pressing again - the game is minimized, the map opens
 By pressing the hotkey, the script expands the window with the map and minimizes the window with the game if there is no map, the script will launch the map from the default browser
 
 The configuration file has additional parameters "data\tofuConfig.ini", map selection, browser selection, mouse centering.
+
+In the configuration file "data\GroupNameMap1337.txt " a list of names with the name of the map, the script focuses on a window with a matching name.
 
 __F2 - *Overlay__
 
@@ -92,11 +92,37 @@ Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboa
 - 8 - *SI AFK farming, Farm tickets in the amusement park. We get on the horse and press "F4"
 - 9 - *SI AFK farming, PVP. Open the PVP menu, press "F4" and the script plays PVP. Defeats bots, loses to players.
 - 10 - *CS AFK Farming, AFK Ene Hold. He stands still and strikes with a hammer
-- 11 - Camera distance. Always move the camera away
+- 11 - The distance of the camera. Always move the camera away
 - 12 - *CS AFK farming, achievement climber. The elevator does not allow you to use the achivka? Stand against the wall and the script itself will crawl along the wall and cancel. Don't forget to enable automatic climbing in the settings.
 - 13 - *SI AFK farming, Fishing. Turn on the script and start fishing, the script will catch the fish itself and continue fishing by itself.
 
 *Farm stuff works well on the "VMware workstation" virtual machine, possibly on "VirtualBox" (° ʖ °)
+
+__F6 F7 F8 - Switch preset matrices__
+
+Playing with different builds, we switch between sets of armor, weapons, matrices. The game provides the ability to create armor and weapon presets, but there are no matrix presets. The script switches the presets of the matrices. It is necessary to bind the schedule in "data\tofuConfig.ini".
+
+Settings:
+
+Parameter "Set1Name=ElectroDD" set the name
+
+Parameter "Set1ArraySlot1=3-2-2-3" [Number in order](https://i.imgur.com/T2Lz9bW .jpg) in the matrix selection menu
+
+Parameter "key_Set1matx=F6" hotkey
+
+Parameter "Checkbox1Set1matx=1" enable disable hotkey
+
+How to use:
+
+Open the weapons tab and press "F6", the script will mix the matrices and set them according to the config settings.
+
+Possible problems:
+
+The script is too slow-does it interfere with the matrix too fast? The parameter "SetSleepMtx=250" is responsible for the delay of clicks, the interface lags on DX11 and at high speed the script will go wrong. By the DX12 output, I think you can reduce the delay.
+
+As the game progresses, new matrices will drop out and the schedule will change.
+
+The flow is interrupted by pressing any key.
 
 __F9 - Automatically accept the lobby__
 
@@ -121,7 +147,7 @@ PgDn - Suspend - resume AHK, will help solve the problem with the chat
 
 __X - Endless Climbing__
 
-The name speaks for itself. The main feature of the script, the basis of the basics!, perfectly measured the timings, after using the script, it will not be possible to play without a script, very addictive. It does not work as efficiently on inclined surfaces.
+The name speaks for itself. The main feature of the script, the basis of the basics!, perfectly measured the timings, after using the script, it will not be possible to play without the script. It does not work as effectively on inclined surfaces.
 
 __4 - Abuzny flight__
 
@@ -144,22 +170,22 @@ By pressing the "Macro Key", the selected macro is launched below:
 
 You can fly the entire map along and across on one strip of stamina: climb higher, jump and press "Macro Key"
 
-- Numpad 4 - Huma combo t1 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
-- Numpad 5 - Huma combo t2 [Youtube](https://www.youtube.com/watch?v=65pO6xIZakU&t=123s)
+- Numpad 4 - TianDash
+- Numpad 5 - RubyAA
 - Numpad 6 - FRIGG Shift+LButton
 - Numpad 7 - Bhop 50ms (Jetboard Jumping) (Ride a surfboard on the ground)
 - Numpad 8 - Samir Dash walking jerkily [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
 - Numpad 9 - Nemesis Air hold (While in the air to hold the "Macro Key")
-- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8)
-- NumpadSub - Click Hold, hold down the mouse click (If "UseControlSendVar=1" the window shot through 500 ms)
+- NumpadAdd - Diluc Vertical Flight (Equip and bind the glider) [Youtube](https://www.youtube.com/watch?v=5pifo1iYAG8 )
+- NumpadSub - Click Hold, hold the mouse click (If "UseControlSendVar=1" the window shot through 500 ms)
 - Alt + Numpad 0 - Lin hold [Youtube](https://www.youtube.com/watch?v=SiNaSr4MjXo )
 - Alt + Numpad 1 - Samir (high jump and spam attacks)
-- Alt + Numpad 2 - Lyra God Mod
+- Alt + Numpad 2 - Lyra God Mod + Car factory?
 - Alt + Numpad 3 - Nemesis
 2NH - Alt + Numpad 4 - TSUBASA R5 [Top DPS](https://docs.google.com/spreadsheets/d/1ZrJokNh_0AF_9welc7Etz6K8jlpzi5bXpiWz-mQZa78/edit#gid=0 )
 - Alt + Numpad 5 - SHIRO Annihilation (Settings => Basic => Hit Frame - OFF)
 - Alt + Numpad 6 - Claudia long jump [Youtube](https://youtu.be/5pifo1iYAG8?t=171 ), configure "ClaudiaJumpVar=0"
-- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind the jetpack). Flight to Coco Riter.
+- Alt + Numpad 7 - Qiqi Vertical Flight (Equip and bind jetpack). Flight to Coco Riter.
 - Alt + Numpad 8 - SHIRO Chakram (Settings => Basic => Hit Frame - OFF)
 - Alt + Numpad 9 - Alyss long jump (Flies worse than Claudia), configure "AlyssJumpVar=0"
 
@@ -180,7 +206,7 @@ The bind of the button "key_ClaudiaLongJumpOth=N", Enabling disabling "Checkbox1
 
 <details>
 <summary>Configuration file</summary>
-There is a file "data\tofuConfig.ini" in the folder, you can configure all the buttons and disable the functionality you don't need
+There is a file "data\tofuConfig.ini" in the folder, you can configure all the buttons and disable the functionality you do not need
 
 [Virtual Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes )
 </details>
@@ -191,24 +217,24 @@ There is a file "data\tofuConfig.ini" in the folder, you can configure all the b
 
 It is difficult to briefly explain how AutoHotkey and anti-cheats work, everything will be in detail later.
 
-Crutches that don't help much. There are 4 items in the configuration file "data\tofuConfig.ini"
+Crutches that don't help much. There are 4 items in the configuration file "data\tofuConfig.ini" 
 
-- ScWinrenamer=1 Window Renamer
-- ScRenamer=0 Script Renamer
-- ScHachCh=0 Hash changer
-- ScRandomTime=0 Randomizer
+ - ScWinrenamer=1 Window Renamer
+ - ScRenamer=0 Script Renamer
+ - ScHachCh=0 Hash changer
+ - ScRandomTime=0 Randomizer
 
-In theory I would be in an executable file "AutoHotkeyU64.exe " I cleaned up mentions of AHK through "Resource_hacker": Name, description, icon, etc.
+In theory I would be in an executable file "AutoHotkeyU64.exe " I cleaned up mentions of AHK through "Resource_hacker": Name, description, icon, etc. 
 
-Then run the modified file through "VMProtect".
+Then run the modified file through "VMProtect". 
 
-Then rename the executable file to "SmackMyAss.exe " and change the extension "TOFu.ahk" to "TOFu.1337Flex" open with "SmackMyAss.exe "
+Then rename the executable file to "SmackMyAss.exe " and change the extension "TOFu.ahk" to "TOFu.1337Flex" open with "SmackMyAss.exe "  
 
 Set "ScWinrenamer" "ScRenamer" "schachch" "ScRandomTime" to "1", rejecting "UseControlSendVar" to "0"
 
 Interpreter + script on a flash drive, run before the game and extract
 
-The chance of being caught is 0.0000000001%
+Chance of being caught 0.0000000001%
 
 Something else...
 </details>
@@ -217,10 +243,13 @@ Something else...
 <summary>Problems</summary>
 The script does not run \ Runs but nothing works at all?
 
-- The main reason I use "AutoHotkeyU64.exe " 64-bit Unicode version with Cyrillic support. You have a different version. You need to remove AutoHotkey and install it following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
-- Something is interfering with the correct operation of the script. Add to the antivirus exception.
+ - The main reason I use "AutoHotkeyU64.exe " 64-bit Unicode version with Cyrillic support. You have a different version. You need to remove AutoHotkey and install it following the instructions. "Custom installation" => "Unicode 64" => All checkboxes => "Install"
+ - Something is interfering with the correct operation of the script. Add to the antivirus exception.
 
 Some function does not work correctly, does not work at all.
 
-- Probably a test function, you need to report the problem by opening a ticket on Github and describing in detail what and how.
+ - After the update, the variables were clogged, delete and download again.
+
+ - Probably a test function, you need to report the problem by opening a ticket on Github and describing in detail what and how.
 </details>
+
