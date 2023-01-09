@@ -33,7 +33,7 @@ You can re-bind to "data\tofuConfig.ini"
 - Pause-Play - Pause - Resume AHK
 - forceUpdate - Download the script and import the settings (in fact - update)
 - Reconnect client - Disable the Internet for the game for 1 sec. You need to configure the parameter "GameDirFirewall="
-- Game settings - Additional settings: Freeze settings, Switch the game to [Directx 12 \ Directx 11](https://www.reddit.com/r/TowerofFantasy/comments/z6h5vp/guide_to_enabling_dx12_and_raytracing /)
+- Game settings - Additional settings: Freeze settings, Switch the game to [Directx 12 \ Directx 11](https://www.reddit.com/r/TowerofFantasy/comments/z6h5vp/guide_to_enabling_dx12_and_raytracing/)
 - Create AHK shortcut - Create a shortcut on the desktop
 - Exit - Shut down AHK
 </details>
