@@ -91,7 +91,7 @@ Special macros can be switched "Alt + Up" and "Alt + Down" (arrows on the keyboa
 - 7 - Camera distance. Always move the camera away
 - 8 - *SI AFK farming, Farm tickets at the amusement park. We get on the horse and press "F4"
 - 9 - *CS AFK Farming, AFK Ene Hold. He stands still and hits with a hammer
-- 10 - *SI AFK farming, Farm Frontier (Friendship, experience, materials. To work, press "F4" and select a slot. The script itself will submit a search and so on. Asist+, Autoboy+, Reconnect+. Auto mode and manual mode "FrontierTextSearch=1")
+- 10 - *SI AFK farming, Farm Frontier (Friendship, experience, materials)
 - 11 - *SI AFK farming, Fishing. Turn on the script and start fishing, the script will catch the fish itself and continue fishing by itself.
 - 12 - *SI AFK farming, Farm event (the last one at the time of the script update. 18.01.2023)
 
